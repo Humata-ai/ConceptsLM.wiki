@@ -1,10 +1,32 @@
-# Conceptual Spaces Data Model
+# Glossary
 
 ## Abstract
 
 This data model represents concepts as geometric structures in multi-dimensional spaces. Each conceptual space is composed of quality dimensions that define the axes along which objects can vary. Concepts are represented as regions within these spaces, and linguistic labels provide the mapping between language and geometric representation.
 
 ## Conceptual Architecture
+
+### Quality Dimensions
+
+Quality dimensions are the fundamental building blocks of conceptual spaces. Each dimension represents a single quality along which entities can vary. Dimensions can be continuous (like temperature or brightness) or discrete (like number of sides).
+
+Multiple quality dimensions combine to form a conceptual space. The number and nature of dimensions varies by the domain being modeled.
+
+### Quality Domain
+
+A quality domain is a collection of related quality dimensions that together characterize a particular aspect of experience or perception. Domains provide a natural grouping of dimensions that tend to co-vary or be processed together cognitively.
+
+For example, the color domain combines three quality dimensions: hue (the spectrum from red through violet), saturation (the intensity or purity of the color), and brightness (the lightness or darkness). Together, these three dimensions form a complete characterization of color perception, and any specific color can be located as a point within this three-dimensional quality domain.
+
+### Property
+
+A property is a convex region of a domain. For example in the color domain there is a convex region labeled "red" which we call a property of that space. As it turns out convex regions of a conceptual space correspond to adjectives in english.
+
+Examples of properties and the corresponding domain
+	•	red, blue → color domain
+	•	tall, short → spatial / size domain
+	•	heavy, light → weight domain
+	•	sweet, bitter → taste domain
 
 ### Conceptual Spaces
 
@@ -18,11 +40,6 @@ A conceptual space is a multi-dimensional geometric structure where each dimensi
 
 Each space defines a JSON schema that governs the structure of values within that space, allowing for both validation and evolution over time through schema versioning.
 
-### Quality Dimensions
-
-Quality dimensions are the fundamental building blocks of conceptual spaces. Each dimension represents a single quality along which entities can vary. Dimensions can be continuous (like temperature or brightness) or discrete (like number of sides).
-
-Multiple quality dimensions combine to form a conceptual space. The number and nature of dimensions varies by the domain being modeled.
 
 ### Conceptual Space Objects
 
