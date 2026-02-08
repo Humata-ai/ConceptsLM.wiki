@@ -10,5 +10,6 @@ This wiki contains documentation and information about the ConceptsDB project.
 
 - [Home](Home)
 - [Glossary](Glossary)
+- [Developmental Word Learning](Developmental-Word-Learning)
 - [Updating the Conceptual Space Definition](Updating-the-Conceptual-Space-Definition)
 
