@@ -28,32 +28,22 @@ Examples of properties and the corresponding domain
 	•	heavy, light → weight domain
 	•	sweet, bitter → taste domain
 
-### Conceptual Spaces
+### Object Category
 
-A conceptual space is a multi-dimensional geometric structure where each dimension represents a quality domain. These spaces provide the geometric framework in which concepts exist. The model supports an arbitrary number of conceptual spaces, each capturing a different domain of variation. Examples might include:
+An object category is determined by (Gärdenfors, The Geometry of Meaning, p124):
 
-- Color space (hue, saturation, brightness)
-- Shape space (curvature, symmetry, sides)
-- Taste space (sweetness, bitterness, sourness)
-- Spatial location space (latitude, longitude)
-- Acoustic space (pitch, loudness, timbre)
+1. A set of relevant domains (may be expanded over time)
+2. A set of convex regions in these domains (in some cases, the region may be the entire domain)
+3. Prominence weights of the domains (dependent on context)
+4. Information about how the regions in different domains are correlated
+5. Information about meronomic (part-whole) relations
 
-Each space defines a JSON schema that governs the structure of values within that space, allowing for both validation and evolution over time through schema versioning.
+Examples of object categories might include:
+
+- Apple: regions in color domain (red, green, yellow), shape domain (roundness, size), taste domain (sweetness, tartness), texture domain (crispness, smoothness)
+- Bird: regions in shape domain, size domain, color domain, with meronomic relations (has wings, has beak, has feathers)
+- Chair: regions in shape domain (back, seat, legs), size domain, material domain, with specific part-whole structure
+
+The prominence weights allow context-dependent emphasis. For example, when identifying fruit, the color and taste domains might be more prominent than texture, while when packing fruit for shipping, size and firmness become more prominent.
 
 
-### Conceptual Space Objects
-
-These are specific points or regions within a conceptual space, representing the geometric coordinates of particular instances. A conceptual space object captures a precise location in the multi-dimensional space defined by its parent conceptual space.
-
-For instance, in a color space, the RGB coordinates (255, 0, 0) would be a conceptual space object representing pure red. In a shape space, coordinates specifying 4 sides, 90-degree angles, and perfect symmetry would represent a square.
-
-### Concepts
-
-Concepts are abstract entities that may be represented across multiple conceptual spaces simultaneously. Unlike conceptual space objects (which are geometric points), concepts serve as anchors that tie together:
-
-1. Geometric representations across one or more spaces
-2. Linguistic labels in various languages
-
-A concept like "apple" might connect to points in color space (red, green, yellow regions), shape space (roundness, size), taste space (sweetness, tartness), and texture space (crispness, smoothness).
-
-This multi-space representation reflects the fact that natural concepts typically span multiple perceptual and cognitive domains.
