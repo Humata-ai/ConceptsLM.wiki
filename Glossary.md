@@ -30,7 +30,7 @@ Examples of properties and the corresponding domain
 
 ### Object Category
 
-An object category is determined by (Gärdenfors, The Geometry of Meaning, p124):
+An object category is determined by:
 
 1. A set of relevant domains (may be expanded over time)
 2. A set of convex regions in these domains (in some cases, the region may be the entire domain)
@@ -45,5 +45,22 @@ Examples of object categories might include:
 - Chair: regions in shape domain (back, seat, legs), size domain, material domain, with specific part-whole structure
 
 The prominence weights allow context-dependent emphasis. For example, when identifying fruit, the color and taste domains might be more prominent than texture, while when packing fruit for shipping, size and firmness become more prominent.
+
+### Objects
+
+Objects (or individuals) can be represented as points in a conceptual space. Such a point is a vector of coordinates, one for each dimension in the space. In this way, each physical object can be allocated a specific spatial position, color, weight, shape, size, temperature, and so on.
+
+Objects are a special kind of category where all regions (or known regions) of the domains are reduced to points. This means:
+
+- Objects always have internally consistent properties. Since "blue" and "yellow" are disjoint properties in the color space, no object can be both blue and yellow (all over). This eliminates the need for meaning postulates to exclude contradictory properties.
+
+- The vectors are cognitive construals and do not necessarily represent all properties of a real object. For example, one can perceive a horse without representing its smell. Such partial representations use partial vectors where arguments for some dimensions are undetermined.
+
+- Objects can be seen as very narrow categories. This provides the cognitive foundation for why nouns (referring to categories) and names (referring to objects/individuals) have similar semantic and syntactic functions.
+
+Examples:
+- A specific apple as a point: precise coordinates in color (RGB values), shape (exact curvature measurements), taste (specific sweetness level), spatial location (x, y, z coordinates)
+- Two identical books distinguished only by their spatial locations
+- An imagined horse represented with partial vector (visual properties known, smell undetermined)
 
 
