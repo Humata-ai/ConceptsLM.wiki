@@ -18,15 +18,17 @@ A quality domain is a collection of related quality dimensions that together cha
 
 For example, the color domain combines three quality dimensions: hue (the spectrum from red through violet), saturation (the intensity or purity of the color), and brightness (the lightness or darkness). Together, these three dimensions form a complete characterization of color perception, and any specific color can be located as a point within this three-dimensional quality domain.
 
-### Property
+### Property (Adjective)
 
 A property is a convex region of a domain. For example in the color domain there is a convex region labeled "red" which we call a property of that space. As it turns out convex regions of a conceptual space correspond to adjectives in english.
 
 Examples of properties and the corresponding domain
-	•	red, blue → color domain
-	•	tall, short → spatial / size domain
-	•	heavy, light → weight domain
-	•	sweet, bitter → taste domain
+	• red, blue → color domain
+	• tall, short → spatial / size domain
+	• heavy, light → weight domain
+	• sweet, bitter → taste domain
+
+Property (and therefore adjectives) are represented as a convex region in a single domain. Some adjectives like "healthy" require an "illness-health domain" to support the single domain rule.
 
 ### Object Category
 
