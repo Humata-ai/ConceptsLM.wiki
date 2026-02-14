@@ -30,7 +30,9 @@ Examples of properties and the corresponding domain
 
 Property (and therefore adjectives) are represented as a convex region in a single domain. Some adjectives like "healthy" require an "illness-health domain" to support the single domain rule.
 
-### Object Category
+### Object Category (Noun)
+
+An object category is a structured region across multiple domains that corresponds to nouns in natural language. When we use a common noun like "apple," "bird," or "chair," we are referring to a concept represented as an object category in conceptual space.
 
 An object category is determined by:
 
@@ -48,9 +50,9 @@ Examples of object categories might include:
 
 The prominence weights allow context-dependent emphasis. For example, when identifying fruit, the color and taste domains might be more prominent than texture, while when packing fruit for shipping, size and firmness become more prominent.
 
-### Objects
+### Objects (Names)
 
-Objects (or individuals) can be represented as points in a conceptual space. Such a point is a vector of coordinates, one for each dimension in the space. In this way, each physical object can be allocated a specific spatial position, color, weight, shape, size, temperature, and so on.
+Objects (or individuals) can be represented as points in a conceptual space and correspond to proper names in natural language. When we use a name like "Socrates" or "Mount Everest," we are referring to a specific individual represented as a point in conceptual space. Such a point is a vector of coordinates, one for each dimension in the space. In this way, each physical object can be allocated a specific spatial position, color, weight, shape, size, temperature, and so on.
 
 Objects are a special kind of category where all regions (or known regions) of the domains are reduced to points. This means:
 
@@ -58,7 +60,7 @@ Objects are a special kind of category where all regions (or known regions) of t
 
 - The vectors are cognitive construals and do not necessarily represent all properties of a real object. For example, one can perceive a horse without representing its smell. Such partial representations use partial vectors where arguments for some dimensions are undetermined.
 
-- Objects can be seen as very narrow categories. This provides the cognitive foundation for why nouns (referring to categories) and names (referring to objects/individuals) have similar semantic and syntactic functions.
+- Objects can be seen as very narrow categories—points are simply regions with minimal extent. This provides the cognitive foundation for why nouns and names have similar semantic and syntactic functions in language: they represent the same underlying geometric structure at different levels of specificity.
 
 Examples:
 - A specific apple as a point: precise coordinates in color (RGB values), shape (exact curvature measurements), taste (specific sweetness level), spatial location (x, y, z coordinates)
