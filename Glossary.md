@@ -4,31 +4,159 @@
 
 This data model represents concepts as geometric structures in multi-dimensional spaces. Each conceptual space is composed of quality dimensions that define the axes along which objects can vary. Concepts are represented as regions within these spaces, and linguistic labels provide the mapping between language and geometric representation.
 
-## Conceptual Architecture
+---
 
-### Quality Dimensions
+## Terms
 
-Quality dimensions are the fundamental building blocks of conceptual spaces. Each dimension represents a single quality along which entities can vary. Dimensions can be continuous (like temperature or brightness) or discrete (like number of sides).
+### Achievement
 
-Multiple quality dimensions combine to form a conceptual space. The number and nature of dimensions varies by the domain being modeled.
+A punctual event involving an abrupt change of state (e.g., *arrive*, *die*).
+Geometrically: a discontinuous jump between regions in an event domain.
 
-### Quality Domain
+### Action
 
-A quality domain is a collection of related quality dimensions that together characterize a particular aspect of experience or perception. Domains provide a natural grouping of dimensions that tend to co-vary or be processed together cognitively.
+An event with an intentional agent.
+Geometrically: a force-driven trajectory initiated by an agent vector.
 
-For example, the color domain combines three quality dimensions: hue (the spectrum from red through violet), saturation (the intensity or purity of the color), and brightness (the lightness or darkness). Together, these three dimensions form a complete characterization of color perception, and any specific color can be located as a point within this three-dimensional quality domain.
+### Action Category
 
-### Property (Adjective)
+A region in event space grouping similar action trajectories (e.g., *cutting*, *throwing*).
 
-A property is a convex region of a domain. For example in the color domain there is a convex region labeled "red" which we call a property of that space. As it turns out convex regions of a conceptual space correspond to adjectives in english.
+### Activity
 
-Examples of properties and the corresponding domain
-	• red, blue → color domain
-	• tall, short → spatial / size domain
-	• heavy, light → weight domain
-	• sweet, bitter → taste domain
+An ongoing, unbounded event without a natural endpoint (e.g., *running*).
+Geometrically: an open-ended trajectory.
 
-Property (and therefore adjectives) are represented as a convex region in a single domain. Some adjectives like "healthy" require an "illness-health domain" to support the single domain rule.
+### Agent
+
+The entity exerting force and initiating an action.
+Defined by intentionality, control, and causal origin.
+
+### Antonym
+
+Two lexical items occupying opposing regions within a scalable domain (e.g., *hot* / *cold*).
+
+### Classificatory Domain
+
+A domain primarily used to distinguish kinds (e.g., animal vs artifact).
+
+### Comparatives
+
+Expressions ordering entities along a scalable dimension (e.g., *taller than*).
+Require an ordered metric structure.
+
+### Concept
+
+A convex region in a conceptual space.
+
+### Concept Formation
+
+Creation of a convex region from clustered experiences.
+
+### Conceptual Blending
+
+Partial overlap of regions from different domains producing new structure.
+
+### Conceptual Combination
+
+Geometric operations on regions (intersection, projection, weighting).
+
+### Conceptual Neighborhood
+
+Nearby regions in space representing related concepts.
+
+### Conceptual Space
+
+A geometric representational framework defined by quality dimensions.
+
+### Construal
+
+A way of structuring and foregrounding aspects of a conceptual space.
+Implemented via salience weighting. Representation of perspective.
+
+### Convexity
+
+If two points belong to a concept, all intermediate points belong.
+Crucial for induction and generalization.
+
+### Count Noun
+
+Refers to individuated entities (e.g., *chair*).
+Geometrically: discrete bounded regions.
+
+### Domain
+
+A set of integral quality dimensions forming a coherent subspace.
+
+### Emergent Property
+
+A feature appearing in conceptual combination not prominent in components.
+
+### Event
+
+A trajectory or structured change over time in conceptual space.
+
+### Exemplar
+
+A stored instance within a concept region.
+
+### Force
+
+A vector representing magnitude and direction of causal influence.
+
+### Generics
+
+Statements about kinds (e.g., "Dogs bark").
+Refer to prototype-level properties.
+
+### Goal
+
+Target region guiding a trajectory.
+
+### Hierarchical Relations
+
+Nested region containment reflecting levels of abstraction (e.g., *scarlet* ⊂ *red*).
+
+### Homeomorphic Correspondence
+
+Structure-preserving mapping between conceptual spaces. The geometric basis for metaphor.
+
+### Integral Dimensions
+
+Dimensions that cannot vary independently (e.g., hue and brightness).
+
+### Manner Verb
+
+Encodes how an action occurs (e.g., *run*). Quality domain.
+
+### Mass Noun
+
+Refers to undifferentiated substance (e.g., *water*). Material domain most salient.
+
+### Meronomic Relations
+
+Part–whole relations (e.g., *wheel* → *car*).
+Represent internal topology of regions. Basis for metonymy.
+
+### Metaphor
+
+Cross-domain mapping via homeomorphic correspondence.
+
+### Metonymy
+
+Reference shift within a domain via structured adjacency.
+
+### Name (Proper Name)
+
+Refers to a specific point or tightly bounded region. Individual objects are represented as specific points within an object category space.
+
+### Natural Concept
+
+Grounded in perceptual domains.
+
+### Nonscalable Domain
+
+Domain without ordered metric structure (e.g., hue, circle).
 
 ### Object Category (Noun)
 
@@ -67,4 +195,92 @@ Examples:
 - Two identical books distinguished only by their spatial locations
 - An imagined horse represented with partial vector (visual properties known, smell undetermined)
 
+### Patient
 
+Entity undergoing change due to force.
+
+### Property (Adjective)
+
+A property is a convex region of a domain. For example in the color domain there is a convex region labeled "red" which we call a property of that space. As it turns out convex regions of a conceptual space correspond to adjectives in english.
+
+Examples of properties and the corresponding domain:
+- red, blue → color domain
+- tall, short → spatial / size domain
+- heavy, light → weight domain
+- sweet, bitter → taste domain
+
+Property (and therefore adjectives) are represented as a convex region in a single domain. Some adjectives like "healthy" require an "illness-health domain" to support the single domain rule.
+
+### Prototype
+
+Central, most typical point of a region.
+
+### Quality Dimensions
+
+Quality dimensions are the fundamental building blocks of conceptual spaces. Each dimension represents a single quality along which entities can vary. Dimensions can be continuous (like temperature or brightness) or discrete (like number of sides).
+
+Multiple quality dimensions combine to form a conceptual space. The number and nature of dimensions varies by the domain being modeled.
+
+### Quality Domain
+
+A quality domain is a collection of related quality dimensions that together characterize a particular aspect of experience or perception. Domains provide a natural grouping of dimensions that tend to co-vary or be processed together cognitively.
+
+For example, the color domain combines three quality dimensions: hue (the spectrum from red through violet), saturation (the intensity or purity of the color), and brightness (the lightness or darkness). Together, these three dimensions form a complete characterization of color perception, and any specific color can be located as a point within this three-dimensional quality domain.
+
+### Radial Projection
+
+Projection from higher-dimensional space onto subspace via chosen center.
+Basis for metonymy.
+
+### Region
+
+A connected subset of a conceptual space representing a concept.
+
+### Result
+
+Final state reached after trajectory.
+
+### Result Verb
+
+Encodes outcome of event (e.g., *break*).
+
+### Salience
+
+Context-dependent weighting of dimensions or domains.
+Implemented as dynamic metric adjustment.
+
+### Scalable Domain
+
+Ordered domain supporting comparatives (e.g., temperature).
+
+### Separable Dimensions
+
+Dimensions that vary independently.
+
+### Similarity
+
+Inverse function of distance in conceptual space.
+
+### Specification Function
+
+Narrows a region within a domain (often adjectives).
+
+### Subconceptual Level
+
+Neural/connectionist representation layer.
+
+### Symbolic Level
+
+Discrete, language-like representational layer.
+
+### Synonym
+
+Two lexical items whose regions largely overlap in the same domain.
+
+### Trajectory
+
+A path through conceptual space representing change.
+
+### Typicality Gradient
+
+Graded membership determined by distance from prototype.
