@@ -779,3 +779,7 @@ open ~/Downloads/wordbank_instrument_data.csv
 | sort-by median_age mean_age
 | save -f words_by_learning_age.csv
 ```
+
+---
+
+[Edit this page on GitHub](https://github.com/Humata-ai/ConceptsLM/edit/main/wiki/Developmental-Word-Learning.md)

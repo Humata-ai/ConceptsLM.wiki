@@ -284,3 +284,7 @@ A path through conceptual space representing change.
 ### Typicality Gradient
 
 Graded membership determined by distance from prototype.
+
+---
+
+[Edit this page on GitHub](https://github.com/Humata-ai/ConceptsLM/edit/main/wiki/Glossary.md)

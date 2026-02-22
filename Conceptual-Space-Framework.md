@@ -3,4 +3,12 @@ The framework we are applying to model concepts as geometry is built upon the wo
 
 That being said, this document details how the process unfolds.
 
-WIP
+## Overview
+
+The conceptual space framework provides a geometric representation of concepts, allowing us to model semantic relationships spatially.
+
+**Status:** Work in Progress - Testing wiki sync functionality
+
+---
+
+[Edit this page on GitHub](https://github.com/Humata-ai/ConceptsLM/edit/main/wiki/Conceptual-Space-Framework.md)
