@@ -289,6 +289,10 @@ A path through conceptual space representing change.
 
 Graded membership determined by distance from prototype.
 
+### Verb
+
+A verb root refers either to the force vector or to the result vector of an event (but not both).
+
 ---
 
 [Edit this page on GitHub](https://github.com/Humata-ai/ConceptsLM/edit/main/wiki/Glossary.md)
